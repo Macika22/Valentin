@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>Valentin?</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            padding-top: 50px;
+        }
+
+        h1 {
+            color: #ff4d88;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        .no {
+            background-color: #f44336;
+            color: white;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="content">
+        <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="cuki cica">
+        <h1>Leszel a valentinom?</h1>
+        <button class="yes" onclick="igen()">Igen</button>
+        <button class="no" onclick="nem()">Nem</button>
+    </div>
+
+    <script>
+        function igen() {
+            document.getElementById("content").innerHTML = `
+                <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" alt="táncoló cica">
+                <h1>Yeeey! ❤️</h1>
+            `;
+        }
+
+        function nem() {
+            alert("Próbáld újra 😼");
+            location.reload();
+        }
+    </script>
+
+</body>
+</html>
